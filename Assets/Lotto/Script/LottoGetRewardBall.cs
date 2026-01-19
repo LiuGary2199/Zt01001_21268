@@ -19,7 +19,7 @@ public class LottoGetRewardBall : MonoBehaviour
     }
     private void DownMusic()
     {
-        MusicMgr.GetInstance().PlayEffect(MusicType.UIMusic.sound_lotto_reward);
+        SuiteDon.UseCustomer().HissRatify(SuiteSill.UIMusic.sound_lotto_reward);
     }
     private void StopMusic()
     {
@@ -28,7 +28,7 @@ public class LottoGetRewardBall : MonoBehaviour
     private void GetReward()
     {
         lottoGroup.GetReward();
-        lottoGroup.LightGroup.GetComponent<LightGroup>().FX_Fire.SetActive(false);
+        lottoGroup.RoyalReply.GetComponent<RoyalReply>().FX_Barb.SetActive(false);
     }
 
 }

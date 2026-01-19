@@ -24,7 +24,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _NoiseTex:
-        m_Texture: {fileID: 2800000, guid: 50175c0ee18737847ae5b740d3b42e1b, type: 3}
+        m_Texture: {fileID: 2800000, guid: 0e089616b922738469de0fbd937e7b03, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Floats: []

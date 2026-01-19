@@ -23,11 +23,11 @@ public class CashOutEnter : MonoBehaviour
 
     void Start()
     {
-        CashOutManager.GetInstance()._CashOutEnter = this;
-        OpenPanelBtn.onClick.AddListener(() => { UIManager.GetInstance().ShowUIForms(nameof(CashOutPanel)); });
+        CashOutManager.UseCustomer()._CashOutEnter = this;
+        OpenPanelBtn.onClick.AddListener(() => { UITraffic.UseCustomer().LaneUIMovie(nameof(CashOutPanel)); });
         UpdateMoney();
 
-        if (CommonUtil.IsApple())
+        if (EndingMine.SoAlong())
             gameObject.SetActive(false);
     }
 
@@ -43,10 +43,10 @@ public class CashOutEnter : MonoBehaviour
         MaxMoneyFillAnim?.Kill(true);
 
         float MoneyStart = float.Parse(MoneyText.text, CultureInfo.CurrentCulture);
-        MoneyTextAnim = DOTween.To(() => MoneyStart, x => MoneyText.text = x.ToString("F2"), CashOutManager.GetInstance().Money, 1f);
-        CashText.text = CashOutManager.GetInstance().Data.Cash.ToString("F2");
-        float MaxMoney = float.Parse(NetInfoMgr.instance.ConfigData.convert_goal, CultureInfo.CurrentCulture);
-        float MoneyEnd = CashOutManager.GetInstance().Money;
+        MoneyTextAnim = DOTween.To(() => MoneyStart, x => MoneyText.text = x.ToString("F2"), CashOutManager.UseCustomer().Money, 1f);
+        CashText.text = CashOutManager.UseCustomer().Data.Cash.ToString("F2");
+        float MaxMoney = float.Parse(LagFlowDon.instance.FeebleYarn.convert_goal, CultureInfo.CurrentCulture);
+        float MoneyEnd = CashOutManager.UseCustomer().Money;
         MaxMoneyFillAnim = DOTween.To(() => MaxMoneyFill.fillAmount, x => MaxMoneyFill.fillAmount = x, Mathf.Min(1, MoneyEnd / MaxMoney), 1f);
     }
     public void MoneyToCashAnim(bool IconFly)
@@ -57,7 +57,7 @@ public class CashOutEnter : MonoBehaviour
 
         float MoneyStart = float.Parse(MoneyText.text, CultureInfo.CurrentCulture);
         float CashOutStart = float.Parse(CashText.text, CultureInfo.CurrentCulture);
-        float CashOutEnd = CashOutManager.GetInstance().Data.Cash;
+        float CashOutEnd = CashOutManager.UseCustomer().Data.Cash;
         MoneyTextAnim = DOTween.To(() => MoneyStart, x => MoneyText.text = x.ToString("F2"), 0, 1f);
         CashTextAnim = DOTween.To(() => CashOutStart, x => CashText.text = x.ToString("F2"), CashOutEnd, 1f).SetDelay(.7f);
 
@@ -73,7 +73,7 @@ public class CashOutEnter : MonoBehaviour
                 img.transform.DOMove(FlyEnd.transform.position, .7f).SetEase(Ease.Linear).SetDelay(i * 0.1f).OnComplete(() =>
                 {
                     img.gameObject.SetActive(false);
-                    MusicMgr.GetInstance().PlayEffect(MusicType.UIMusic.sound_getreward);
+                    SuiteDon.UseCustomer().HissRatify(SuiteSill.UIMusic.sound_getreward);
                 });
             }
         }

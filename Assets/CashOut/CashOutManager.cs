@@ -8,7 +8,7 @@ using System.Text;
 using System.Globalization;
 
 /// <summary> 提现功能管理 </summary>
-public class CashOutManager : MonoSingleton<CashOutManager>
+public class CashOutManager : LobeFoodstuff<CashOutManager>
 {
     [Header("短剧后台的产品id")]
     public string AppInfo = "4";
@@ -27,8 +27,8 @@ public class CashOutManager : MonoSingleton<CashOutManager>
 
     private void Start()
     {
-        Account = SaveDataManager.GetString("CashOut_Account");
-        Money = SaveDataManager.GetFloat("CashOut_Money");
+        Account = CardYarnTraffic.UseMakeup("CashOut_Account");
+        Money = CardYarnTraffic.UseWidow("CashOut_Money");
     }
 
     private void OnApplicationPause(bool pauseStatus)
@@ -37,11 +37,11 @@ public class CashOutManager : MonoSingleton<CashOutManager>
         if (pauseStatus && Seconds > 0)
         {
             string title = "Your reward is ready!";
-            string info = $"All {NetInfoMgr.instance.ConfigData.CashOut_MoneyName} have been converted,Please check your rewaeds!";
-            NotificationManager.Instance.ClearNotification();
-            NotificationManager.Instance.ScheduleNotification(title, info, (int)Seconds);
+            string info = $"All {LagFlowDon.instance.FeebleYarn.CashOut_MoneyName} have been converted,Please check your rewaeds!";
+            IndividuallyTraffic.Customer.ArgonIndividually();
+            IndividuallyTraffic.Customer.PatriciaIndividually(title, info, (int)Seconds);
             for (int i = 0; i < 10; i++) // 10次延时 10800秒 3小时
-                NotificationManager.Instance.ScheduleNotification(title, info, (int)Seconds + (i * 10800));
+                IndividuallyTraffic.Customer.PatriciaIndividually(title, info, (int)Seconds + (i * 10800));
         }
     }
 
@@ -52,7 +52,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
             {"app_info", AppInfo},
             {"app_version", Application.version},
             {"lang", I2.Loc.LocalizationManager.CurrentLanguage},
-            {"Authorization", SaveDataManager.GetString("CashOut_Token")},
+            {"Authorization", CardYarnTraffic.UseMakeup("CashOut_Token")},
             {"platform", WithdrawPlatform},
             {"os_version", SystemInfo.operatingSystem},
             {"device_name", SystemInfo.deviceName},
@@ -62,12 +62,12 @@ public class CashOutManager : MonoSingleton<CashOutManager>
 
     public void Login() // 登录
     {
-        string Platform = "Android";
+        string Platform = "iOS";
         if (Application.platform == RuntimePlatform.IPhonePlayer)
             Platform = "iOS";
-        string DeviceAdId = SaveDataManager.GetString("gaid");
+        string DeviceAdId = CardYarnTraffic.UseMakeup("gaid");
         if (Application.platform == RuntimePlatform.IPhonePlayer)
-            DeviceAdId = SaveDataManager.GetString("idfv");
+            DeviceAdId = CardYarnTraffic.UseMakeup("idfv");
         var loginRequest = new Request_Login
         {
             platform = Platform,
@@ -80,7 +80,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
         string loginUrl = $"{BaseUrl}/login";
         CashOutLog($"请求URL: {loginUrl}  请求体: {jsonBody}", false);
 
-        NetWorkManager.GetInstance().HttpPostJson(
+        LagScatTraffic.UseCustomer().SateComeDuck(
             url: loginUrl,
             jsonData: jsonBody,
             success: (result) =>
@@ -92,7 +92,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
                     if (response.code == 0)
                     {
                         //刷新token 获取提现规则
-                        SaveDataManager.SetString("CashOut_Token", response.data.token);
+                        CardYarnTraffic.YewMakeup("CashOut_Token", response.data.token);
                         GetWithdrawRule();
                         //整理数据
                         Data = new CashOutData();
@@ -100,26 +100,43 @@ public class CashOutManager : MonoSingleton<CashOutManager>
                         Data.Cash = float.Parse(response.data.cash, CultureInfo.InvariantCulture);
                         DateTime ConvertTime = DateTime.Parse(response.data.convert_time);
                         if (PlayerPrefs.HasKey("CashOut_ConvertTime"))
-                            Data.ConvertTime = long.Parse(SaveDataManager.GetString("CashOut_ConvertTime"));
+                            Data.ConvertTime = long.Parse(CardYarnTraffic.UseMakeup("CashOut_ConvertTime"));
                         if (Data.ConvertTime < ConvertTime.Ticks)
                         {
                             Money = 0;
-                            SaveDataManager.SetFloat("CashOut_Money", Money);
+                            CardYarnTraffic.YewWidow("CashOut_Money", Money);
                         }
                         Data.ConvertTime = ConvertTime.Ticks;
-                        SaveDataManager.SetString("CashOut_ConvertTime", Data.ConvertTime.ToString());
+                        CardYarnTraffic.YewMakeup("CashOut_ConvertTime", Data.ConvertTime.ToString());
                         InvokeRepeating(nameof(ConvertTimeCount), 1, 1);
 
                         // 更新UI
                         _CashOutPanel?.UpdateMoney();
                         _CashOutEnter?.UpdateMoney();
+                        //归因渠道
+                        if (PlayerPrefs.HasKey("FirstCheckSourceTime"))
+                            FirstCheckSourceTime = long.Parse(PlayerPrefs.GetString("FirstCheckSourceTime"));
+                        if (FirstCheckSourceTime == 0) //第一次检查归因渠道时间
+                        {
+                            FirstCheckSourceTime = DateTime.Now.Ticks;
+                            PlayerPrefs.SetString("FirstCheckSourceTime", FirstCheckSourceTime.ToString());
+                        }
+                        GetTrackerSource();
+                        TrackerSource = PlayerPrefs.GetString("TrackerSource");
+                        if (string.IsNullOrEmpty(TrackerSource))
+                            GetTrackerSource();
+                        else
+                            AdSceneManager.Instance.SetupSDK();
+                        //测试模式可直接初始化
+                        if (AdSceneManager.Instance.IsTest)
+                            AdSceneManager.Instance.SetupSDK();
 
                         Ready = true;
                     }
                     else
                     {
                         CashOutLog($"登录失败: {response.msg}", true);
-                        ToastManager.GetInstance().ShowToast("Login fail :" + response.msg);
+                        OasisTraffic.UseCustomer().LaneOasis("Login fail :" + response.msg);
                     }
                 }
                 catch (Exception e)
@@ -130,11 +147,70 @@ public class CashOutManager : MonoSingleton<CashOutManager>
             fail: () =>
             {
                 CashOutLog("登录请求失败", true);
-                ToastManager.GetInstance().ShowToast("Login fail");
+                OasisTraffic.UseCustomer().LaneOasis("Login fail");
                 Ready = false;
             },
             timeout: 3f,
             headers: Headers()
+        );
+    }
+    public void GetTrackerSource() // 获取归因渠道
+    {
+        string url = $"{BaseUrl}/user/tracker";
+        LagScatTraffic.UseCustomer().SateUse(
+         url,
+         (result) =>
+         {
+             try
+             {
+                 var response = JsonMapper.ToObject<Response_Tracker>(result.downloadHandler.text);
+                 if (response.code == 0) // 成功状态码
+                 {
+                     TrackerSource = response.data.source;
+                     PlayerPrefs.SetString("TrackerSource", TrackerSource);
+                     CashOutLog("成功获取归因渠道： " + TrackerSource, false);
+
+                     // 归因渠道不为空时初始化LjgbSdk
+                     if (!string.IsNullOrEmpty(TrackerSource))
+                     {
+                         AdSceneManager.Instance.SetupSDK();
+                         //上报用时
+                         int TotalTime = (int)TimeSpan.FromTicks(DateTime.Now.Ticks - FirstCheckSourceTime).TotalSeconds; //实际用时
+                         int Time30 = (TotalTime / 30) + 1;  //用了几个30秒
+                         ComeSquatHunger.UseCustomer().UrgeSquat("4010", Time30.ToString(), TotalTime.ToString(), TrackerSource); //上报获取归因渠道成功
+                     }
+                     else
+                     {
+                         print(TimeSpan.FromTicks(DateTime.Now.Ticks - FirstCheckSourceTime));
+                         if (TimeSpan.FromTicks(DateTime.Now.Ticks - FirstCheckSourceTime) > TimeSpan.FromMinutes(30))
+                         {
+                             TrackerSource = "Null";
+                             PlayerPrefs.SetString("TrackerSource", TrackerSource);
+                             ComeSquatHunger.UseCustomer().UrgeSquat("4011");
+                             CashOutLog("距离初次检查超过30分钟 永不再检查归因渠道", true);
+                             return;
+                         }
+
+                         Invoke(nameof(GetTrackerSource), 31f);
+                     }
+                     LastCheckSourceTime = DateTime.Now.Ticks;
+                 }
+                 else
+                 {
+                     CashOutLog($"获取归因渠道失败: {response.msg}", true);
+                 }
+             }
+             catch (Exception e)
+             {
+                 CashOutLog($"解析获取归因渠道响应数据失败: {e.Message}", true);
+             }
+         },
+         fail: () =>
+         {
+             CashOutLog("获取归因渠道请求失败", true);
+         },
+         timeout: 3f,
+         headers: Headers()
         );
     }
 
@@ -142,7 +218,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
     {
         CancelInvoke(nameof(ConvertTimeCount));
         string url = $"{BaseUrl}/user";
-        NetWorkManager.GetInstance().HttpGet(
+        LagScatTraffic.UseCustomer().SateUse(
             url: url,
             success: (result) =>
             {
@@ -154,14 +230,14 @@ public class CashOutManager : MonoSingleton<CashOutManager>
                     {
                         string Event_Money = Money.ToString();
 
-                        double OldCash = SaveDataManager.GetDouble("CashOut_Cash");
+                        double OldCash = CardYarnTraffic.UseBoomer("CashOut_Cash");
                         float NewCash = float.Parse(response.data.cash, CultureInfo.InvariantCulture);
                         DateTime ConvertTime = DateTime.Parse(response.data.convert_time);
                         //当前时间小于后台时间 代表新一轮转换开始 清空Money
                         if (Data.ConvertTime < ConvertTime.Ticks)
                         {
                             Money = 0;
-                            SaveDataManager.SetFloat("CashOut_Money", Money);
+                            CardYarnTraffic.YewWidow("CashOut_Money", Money);
                         }
                         if (Money == 0)
                         {
@@ -172,7 +248,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
 
                             //打点 如果钱转化了 上报转化信息
                             if (IsIconFly)
-                                PostEventScript.GetInstance().SendEvent("1302", Event_Money, NewCash.ToString());
+                                ComeSquatHunger.UseCustomer().UrgeSquat("1302", Event_Money, NewCash.ToString());
                         }
                         else
                         {
@@ -181,11 +257,11 @@ public class CashOutManager : MonoSingleton<CashOutManager>
                             _CashOutEnter?.UpdateMoney();
                         }
                         Data.ConvertTime = ConvertTime.Ticks;
-                        SaveDataManager.SetString("CashOut_ConvertTime", Data.ConvertTime.ToString());
+                        CardYarnTraffic.YewMakeup("CashOut_ConvertTime", Data.ConvertTime.ToString());
                         Data.Cash = NewCash;
 
                         InvokeRepeating(nameof(ConvertTimeCount), 0, 1);
-                        SaveDataManager.SetDouble("CashOut_Cash", Data.Cash);
+                        CardYarnTraffic.YewBoomer("CashOut_Cash", Data.Cash);
                         _CashOutPanel?.CloseLoading_UpdateUI();
                     }
                     else
@@ -211,7 +287,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
     {
         string url = $"{BaseUrl}/withdraw/rule?platform={WithdrawPlatform}";
 
-        NetWorkManager.GetInstance().HttpGet(
+        LagScatTraffic.UseCustomer().SateUse(
             url: url,
             success: (result) =>
             {
@@ -246,7 +322,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
     {
         if (Data.Cash < MinWithdrawCount)
         {
-            ToastManager.GetInstance().ShowToast($"Minimum withdrawal amount {MinWithdrawCount}");
+            OasisTraffic.UseCustomer().LaneOasis($"Minimum withdrawal amount {MinWithdrawCount}");
             _CashOutPanel?.CloseLoading_Withdraw(true);
             string Amount = Data.Cash.ToString("F2");
             SendWithdrawEvent(Amount, false);
@@ -265,7 +341,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
         string jsonBody = JsonMapper.ToJson(withdrawRequest);
         string url = $"{BaseUrl}/withdraw";
 
-        NetWorkManager.GetInstance().HttpPostJson(
+        LagScatTraffic.UseCustomer().SateComeDuck(
             url: url,
             jsonData: jsonBody,
             success: (result) =>
@@ -293,7 +369,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
                 {
                     CashOutLog($"解析提现响应数据失败: {e.Message}", true);
                     _CashOutPanel?.CloseLoading_Withdraw();
-                    ToastManager.GetInstance().ShowToast("Withdraw fail :" + e.Message);
+                    OasisTraffic.UseCustomer().LaneOasis("Withdraw fail :" + e.Message);
 
                     SendWithdrawEvent(withdrawRequest.amount, false);
                 }
@@ -311,13 +387,13 @@ public class CashOutManager : MonoSingleton<CashOutManager>
     }
     void SendWithdrawEvent(string Event_Cash, bool IsSuccess) //打点 提现成功或失败
     {
-        PostEventScript.GetInstance().SendEvent("1303", Event_Cash, IsSuccess ? "1" : "0");
+        ComeSquatHunger.UseCustomer().UrgeSquat("1303", Event_Cash, IsSuccess ? "1" : "0");
     }
 
     public void GetWithdrawRecord() // 获取提现记录
     {
         string url = $"{BaseUrl}/withdraw";
-        NetWorkManager.GetInstance().HttpGet(
+        LagScatTraffic.UseCustomer().SateUse(
             url: url,
             success: (result) =>
             {
@@ -369,7 +445,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
         string jsonBody = JsonMapper.ToJson(requestData);
         CashOutLog($"上报ecpmURL: {url}  请求体: {jsonBody}", false);
 
-        NetWorkManager.GetInstance().HttpPostJson(
+        LagScatTraffic.UseCustomer().SateComeDuck(
             url: url,
             jsonData: jsonBody,
             success: (result) =>
@@ -421,10 +497,10 @@ public class CashOutManager : MonoSingleton<CashOutManager>
     {
         string url = $"{BaseUrl}/user/ad";
         RequestData_ReportAdjustID requestData = new RequestData_ReportAdjustID();
-        requestData.id = AdjustInitManager.Instance.GetAdjustAdid();
+        requestData.id = PhylumSizeTraffic.Instance.UsePhylumForm();
         string jsonBody = JsonMapper.ToJson(requestData);
         CashOutLog($"上报adjust_idURL: {url}  请求体: {jsonBody}", false);
-        NetWorkManager.GetInstance().HttpPostJson(
+        LagScatTraffic.UseCustomer().SateComeDuck(
             url: url,
             jsonData: jsonBody,
             success: (result) =>
@@ -491,7 +567,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
     public void AddMoney(float Value)
     {
         Money += Value;
-        SaveDataManager.SetFloat("CashOut_Money", Money);
+        CardYarnTraffic.YewWidow("CashOut_Money", Money);
         _CashOutPanel?.UpdateMoney();
         _CashOutEnter?.UpdateMoney();
     }
@@ -509,7 +585,7 @@ public class CashOutManager : MonoSingleton<CashOutManager>
         CancelInvoke(nameof(Count1304Time));
         if (Event_1304Time <= 0)
             return;
-        PostEventScript.GetInstance().SendEvent("1304", Event_1304Time.ToString());
+        ComeSquatHunger.UseCustomer().UrgeSquat("1304", Event_1304Time.ToString());
         Event_1304Time = 0;
     }
 
@@ -529,10 +605,25 @@ public class CashOutManager : MonoSingleton<CashOutManager>
             _CashOutEnter?.MoneyToCashAnim(true);
         }
     }
+    [HideInInspector] public string TrackerSource; // 归因渠道
+    long FirstCheckSourceTime;
+    long LastCheckSourceTime;
 }
 
 #region 接口相关各类请求和响应数据结构
 
+
+
+// 归因渠道
+[System.Serializable]
+public class Response_Tracker : BaseResponse
+{
+    public TrackerData data;
+}
+public class TrackerData
+{
+    public string source;
+}
 // 各种接口数据汇总 UI常用数据
 [System.Serializable]
 public class CashOutData

@@ -7,7 +7,7 @@ using System.Globalization;
 using System.Runtime.InteropServices;
 
 /// <summary> 提现面板 </summary>
-public class CashOutPanel : BaseUIForms
+public class CashOutPanel : DietUIMovie
 {
     public Button CloseBtn; // 关闭按钮
     public GameObject UpdateUI_Loading; // 整体页面的加载
@@ -84,20 +84,20 @@ public class CashOutPanel : BaseUIForms
 
     private void Start()
     {
-        CashOutManager.GetInstance()._CashOutPanel = this;
-        CloseBtn.onClick.AddListener(() => { CloseUIForm(nameof(CashOutPanel)); });
+        CashOutManager.UseCustomer()._CashOutPanel = this;
+        CloseBtn.onClick.AddListener(() => { TodayUIArch(nameof(CashOutPanel)); });
         CashOutBtn.onClick.AddListener(() => { OnCashOutBtn(); });
-        MoneyName = NetInfoMgr.instance.ConfigData.CashOut_MoneyName;
-        InfoText.text = NetInfoMgr.instance.ConfigData.CashOut_Description;
+        MoneyName = LagFlowDon.instance.FeebleYarn.CashOut_MoneyName;
+        InfoText.text = LagFlowDon.instance.FeebleYarn.CashOut_Description;
         InfoPanel_OpenBtn.onClick.AddListener(() => OpenPanel(InfoPanel));
         InfoPanel_CloseBtn.onClick.AddListener(() => ClosePanel(InfoPanel));
-        ContactBtn.GetComponent<Text>().text = NetInfoMgr.instance.BaseUrl;
-        ContactBtn.onClick.AddListener(() => { Application.OpenURL(NetInfoMgr.instance.BaseUrl); });
+        ContactBtn.GetComponent<Text>().text = LagFlowDon.instance.DietHay;
+        ContactBtn.onClick.AddListener(() => { Application.OpenURL(LagFlowDon.instance.DietHay); });
         RecordPanel_OpenBtn.onClick.AddListener(() =>
         {
             OpenPanel(RecordPanel);
             StartLoadingAnim(RecordPanel_Loading);
-            CashOutManager.GetInstance().GetWithdrawRecord();
+            CashOutManager.UseCustomer().GetWithdrawRecord();
         });
         RecordPanel_CloseBtn.onClick.AddListener(() => ClosePanel(RecordPanel));
         PageUpBtn.onClick.AddListener(() => PageUpBtnClick());
@@ -113,24 +113,24 @@ public class CashOutPanel : BaseUIForms
         AccountInput.onEndEdit.AddListener((Info) => OnInputEnd());
         ConfirmAccountInput.onEndEdit.AddListener((Info) => OnInputEnd());
         AccountErrorText.text = "";
-        AccountText.text = CashOutManager.GetInstance().Account;
-        Confirm_AccountText.text = CashOutManager.GetInstance().Account;
+        AccountText.text = CashOutManager.UseCustomer().Account;
+        Confirm_AccountText.text = CashOutManager.UseCustomer().Account;
         if (string.IsNullOrEmpty(AccountText.text))
         {
             AccountText.text = "Account";
             Confirm_AccountText.text = "Account";
         }
-        IDText.text = "UID:" + CashOutManager.GetInstance().Data.UserID;
+        IDText.text = "UID:" + CashOutManager.UseCustomer().Data.UserID;
         PolicyBtn.onClick.AddListener(() =>
         {
-            string url = NetInfoMgr.instance.BaseUrl + "/privacy_policy.html";
+            string url = LagFlowDon.instance.DietHay + "/privacy_policy.html";
 #if UNITY_ANDROID || UNITY_EDITOR
             Application.OpenURL(url);
 #elif UNITY_IOS
         openUrl(url);
 #endif
         });
-        PolicyToggle.isOn = SaveDataManager.GetBool("CashOut_PolicyAgree");
+        PolicyToggle.isOn = CardYarnTraffic.UseTame("CashOut_PolicyAgree");
         ConfirmBtn.onClick.AddListener(() => OnConfimBtn());
         SbmitBtn.onClick.AddListener(() => { OnSbmitBtn(); });
         UpdateMoney();
@@ -145,14 +145,14 @@ public class CashOutPanel : BaseUIForms
     public override void Hidding()
     {
         base.Hidding();
-        CashOutManager.GetInstance().WaitToSendEvent1304();
-        PlinkoManager.Instance.ReStartGame();
+        CashOutManager.UseCustomer().WaitToSendEvent1304();
+        ThreadTraffic.Instance.IDWouldFact();
     }
 
     public void UpdateUserInfo() //拉取用户信息 显示加载界面
     {
         //StartLoadingAnim(UpdateUI_Loading);
-        CashOutManager.GetInstance().UpdateUserInfo();
+        CashOutManager.UseCustomer().UpdateUserInfo();
     }
     public void UpdateTime(string timeStr) //更新剩余时间
     {
@@ -183,9 +183,9 @@ public class CashOutPanel : BaseUIForms
     }
     void OnCashOutBtn() //点击提现 没账户则打开填账户面板 有账户打开确认面板
     {
-        if (CashOutManager.GetInstance().Data == null)
+        if (CashOutManager.UseCustomer().Data == null)
             return;
-        if (string.IsNullOrEmpty(CashOutManager.GetInstance().Account))
+        if (string.IsNullOrEmpty(CashOutManager.UseCustomer().Account))
         {
             OpenPanel(AccountPanel);
             return;
@@ -198,17 +198,17 @@ public class CashOutPanel : BaseUIForms
         string ConfirmAccount = ConfirmAccountInput.text;
         if (string.IsNullOrEmpty(Account) || string.IsNullOrEmpty(ConfirmAccount))
         {
-            ToastManager.GetInstance().ShowToast("Account cannot be empty");
+            OasisTraffic.UseCustomer().LaneOasis("Account cannot be empty");
             return;
         }
         if (!string.IsNullOrEmpty(AccountErrorText.text))
         {
-            ToastManager.GetInstance().ShowToast(AccountErrorText.text);
+            OasisTraffic.UseCustomer().LaneOasis(AccountErrorText.text);
             return;
         }
 
-        CashOutManager.GetInstance().Account = AccountInput.text;
-        SaveDataManager.SetString("CashOut_Account", AccountInput.text);
+        CashOutManager.UseCustomer().Account = AccountInput.text;
+        CardYarnTraffic.YewMakeup("CashOut_Account", AccountInput.text);
         AccountText.text = AccountInput.text;
         Confirm_AccountText.text = AccountInput.text;
         ClosePanel(AccountPanel);
@@ -225,13 +225,13 @@ public class CashOutPanel : BaseUIForms
     {
         if (!PolicyToggle.isOn)
         {
-            ToastManager.GetInstance().ShowToast("Please agree to the policy");
+            OasisTraffic.UseCustomer().LaneOasis("Please agree to the policy");
             return;
         }
-        SaveDataManager.SetBool("CashOut_PolicyAgree", true);
+        CardYarnTraffic.YewTame("CashOut_PolicyAgree", true);
         StartLoadingAnim(CashOutBtn_Loading);
         StartLoadingAnim(SbmitBtn_Loading);
-        CashOutManager.GetInstance().Withdraw();
+        CashOutManager.UseCustomer().Withdraw();
     }
 
     public void UpdateMoney()
@@ -240,11 +240,11 @@ public class CashOutPanel : BaseUIForms
             return;
         //文字滚动动画
         float MoneyStart = float.Parse(MoneyText.text, CultureInfo.CurrentCulture);
-        float MoneyEnd = CashOutManager.GetInstance().Money;
+        float MoneyEnd = CashOutManager.UseCustomer().Money;
         DOTween.To(() => MoneyStart, x => MoneyText.text = x.ToString("F2"), MoneyEnd, 1f);
-        CashText.text = CashOutManager.GetInstance().Data.Cash.ToString("F2");
+        CashText.text = CashOutManager.UseCustomer().Data.Cash.ToString("F2");
         //进度条动画
-        float MaxMoney = float.Parse(NetInfoMgr.instance.ConfigData.convert_goal, CultureInfo.CurrentCulture);
+        float MaxMoney = float.Parse(LagFlowDon.instance.FeebleYarn.convert_goal, CultureInfo.CurrentCulture);
         DOTween.To(() => MaxMoneyFill.fillAmount, x => MaxMoneyFill.fillAmount = x, Mathf.Min(1, MoneyEnd / MaxMoney), 1f);
         DOTween.To(() => MoneyStart, x => MaxMoneyText.text = x.ToString("F2") + "/" + MaxMoney, MoneyEnd, 1f).OnComplete(() =>
         {
@@ -264,11 +264,11 @@ public class CashOutPanel : BaseUIForms
         //文字滚动动画
         float MoneyStart = float.Parse(MoneyText.text, CultureInfo.CurrentCulture);
         float CashOutStart = float.Parse(CashText.text, CultureInfo.CurrentCulture);
-        float CashOutEnd = CashOutManager.GetInstance().Data.Cash;
+        float CashOutEnd = CashOutManager.UseCustomer().Data.Cash;
         DOTween.To(() => MoneyStart, x => MoneyText.text = x.ToString("F2"), 0, 1f);
         DOTween.To(() => CashOutStart, x => CashText.text = x.ToString("F2"), CashOutEnd, 1f).SetDelay(.7f);
         //进度条动画
-        float MaxMoney = float.Parse(NetInfoMgr.instance.ConfigData.convert_goal, CultureInfo.CurrentCulture);
+        float MaxMoney = float.Parse(LagFlowDon.instance.FeebleYarn.convert_goal, CultureInfo.CurrentCulture);
         DOTween.To(() => Mathf.Min(1, MoneyStart / MaxMoney), x => MaxMoneyFill.fillAmount = x, 0, 1f);
         DOTween.To(() => MoneyStart, x => MaxMoneyText.text = x.ToString("F2") + "/" + MaxMoney, 0, 1f);
         DesText.text = $"The more {MoneyName} you collect,the more rewards will be converted!";
@@ -282,13 +282,13 @@ public class CashOutPanel : BaseUIForms
         for (int i = 0; i < RecordItems.Length; i++)
             RecordItems[i].gameObject.SetActive(false);
 
-        if (CashOutManager.GetInstance().Data.Record == null || CashOutManager.GetInstance().Data.Record.Count == 0)
+        if (CashOutManager.UseCustomer().Data.Record == null || CashOutManager.UseCustomer().Data.Record.Count == 0)
         {
             NoRecordTip.SetActive(true);
             return;
         }
 
-        int RecordCount = CashOutManager.GetInstance().Data.Record.Count;
+        int RecordCount = CashOutManager.UseCustomer().Data.Record.Count;
         PageCount = RecordCount / 10;
         if (RecordCount % 10 != 0)
             PageCount++;
@@ -303,7 +303,7 @@ public class CashOutPanel : BaseUIForms
 
         if (itemsToShow <= 0) return; // 安全检查
 
-        List<WithdrawRecordItem> OnePageRecord = CashOutManager.GetInstance().Data.Record.GetRange(startIndex, itemsToShow);
+        List<WithdrawRecordItem> OnePageRecord = CashOutManager.UseCustomer().Data.Record.GetRange(startIndex, itemsToShow);
         for (int i = 0; i < OnePageRecord.Count; i++)
         {
             RecordItems[i].gameObject.SetActive(true);
@@ -449,7 +449,7 @@ public class CashOutPanel : BaseUIForms
 
         if (IsCashOutSuccess)
         {
-            ToastManager.GetInstance().ShowToast("Withdraw success");
+            OasisTraffic.UseCustomer().LaneOasis("Withdraw success");
             ClosePanel(ConfirmAccountPanel);
         }
     }
@@ -512,6 +512,6 @@ public class CashOutPanel : BaseUIForms
 
     public void SendEvent_1301() //打点 拉取数据成功 打开商店
     {
-        PostEventScript.GetInstance().SendEvent("1301", LeftTimeText.text, CashOutManager.GetInstance().Money.ToString());
+        ComeSquatHunger.UseCustomer().UrgeSquat("1301", LeftTimeText.text, CashOutManager.UseCustomer().Money.ToString());
     }
 }

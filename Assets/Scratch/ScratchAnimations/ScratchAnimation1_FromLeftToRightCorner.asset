@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5139e3ef9c5a04665b89a154397cdb91, type: 3}
+  m_Script: {fileID: 11500000, guid: 2164b75d7059a4240b3eec9f536d07a2, type: 3}
   m_Name: ScratchAnimation1_FromLeftToRightCorner
   m_EditorClassIdentifier: 
   Scratches:

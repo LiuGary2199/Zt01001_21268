@@ -28,7 +28,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DissolveMask:
-        m_Texture: {fileID: 2800000, guid: c3492c0b5eb4ae84eabb6fa56d2fa197, type: 3}
+        m_Texture: {fileID: 2800000, guid: e0cbe2d6de35da84889173124a438b1c, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DistoMask:
@@ -44,7 +44,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Texture:
-        m_Texture: {fileID: 2800000, guid: c3492c0b5eb4ae84eabb6fa56d2fa197, type: 3}
+        m_Texture: {fileID: 2800000, guid: e0cbe2d6de35da84889173124a438b1c, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _texcoord:

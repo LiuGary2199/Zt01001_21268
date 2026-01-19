@@ -1,87 +1,91 @@
-﻿{
-	"ConfigInfo": [
-		{
-			"Key": "本配置文件说明"
-		},
-		{
-			"Key": "GamePanel",
-			"Value": "UIPanel\\GamePanel"
-		},
-		{
-			"Key": "BallLevelUpPanel",
-			"Value": "UIPanel\\BallLevelUpPanel"
-		},
-		{
-			"Key": "GameOverPanel",
-			"Value": "UIPanel\\GameOverPanel"
-		},
-		{
-			"Key": "NewMoreRewardPanel",
-			"Value": "UIPanel\\NewMoreRewardPanel"
-		},
-		{
-			"Key": "NewSettingPanel",
-			"Value": "UIPanel\\NewSettingPanel"
-		},
-		{
-			"Key": "ScoreLevelUpPanel",
-			"Value": "UIPanel\\ScoreLevelUpPanel"
-		},
-		{
-			"Key": "SettingPanel",
-			"Value": "UIPanel\\SettingPanel"
-		},
-		{
-			"Key": "Toast",
-			"Value": "UIPanel\\Toast"
-		},
-		{
-			"Key": "LevelCompletePanel",
-			"Value": "UIPanel\\LevelCompletePanel"
-		},
-		{
-			"Key": "RateUsPanel",
-			"Value": "UIPanel\\RateUsPanel"
-		},
-		{
-			"Key": "MoreSlotPanel",
-			"Value": "UIPanel\\MoreSlotPanel"
-		},
-		{
-			"Key": "MoreRewardPanel",
-			"Value": "UIPanel\\MoreRewardPanel"
-		},
-		{
-			"Key": "GoldenPiggyBonusPanel",
-			"Value": "UIPanel\\GoldenPiggyBonusPanel"
-		},
-		{
-			"Key": "BigWinBonusPanel",
-			"Value": "UIPanel\\BigWinBonusPanel"
-		},
-		{
-			"Key": "NormalWinBonusPanel",
-			"Value": "UIPanel\\NormalWinBonusPanel"
-		},
-		{
-			"Key": "ScratchCardPanel",
-			"Value": "UIPanel\\ScratchCardPanel"
-		},
-		{
-			"Key": "LottoPanel",
-			"Value": "UIPanel\\LottoPanel"
-		},
-		{
-			"Key": "AdManagerTestPanel",
-			"Value": "UIPanel\\Test\\AdManagerTestPanel"
-		},
-		{
-			"Key": "AdjustTestPanel",
-			"Value": "UIPanel\\Test\\AdjustTestPanel"
-		},
-		{
-			"Key": "CashOutPanel",
-			"Value": "UIPanel\\CashOutPanel"
-		}
-	]
+{
+  "ConfigInfo": [
+    {
+      "Key": "\u672C\u914D\u7F6E\u6587\u4EF6\u8BF4\u660E"
+    },
+    {
+      "Key": "FactIndus",
+      "Value": "UIPanel\\FactIndus"
+    },
+    {
+      "Key": "WallWheelOxIndus",
+      "Value": "UIPanel\\WallWheelOxIndus"
+    },
+    {
+      "Key": "FactPantIndus",
+      "Value": "UIPanel\\FactPantIndus"
+    },
+    {
+      "Key": "MudPageEnrichIndus",
+      "Value": "UIPanel\\MudPageEnrichIndus"
+    },
+    {
+      "Key": "MudOverseeIndus",
+      "Value": "UIPanel\\MudOverseeIndus"
+    },
+    {
+      "Key": "GreetWheelOxIndus",
+      "Value": "UIPanel\\GreetWheelOxIndus"
+    },
+    {
+      "Key": "OverseeIndus",
+      "Value": "UIPanel\\OverseeIndus"
+    },
+    {
+      "Key": "Oasis",
+      "Value": "UIPanel\\Oasis"
+    },
+    {
+      "Key": "WheelStamfordIndus",
+      "Value": "UIPanel\\WheelStamfordIndus"
+    },
+    {
+      "Key": "HerdIfIndus",
+      "Value": "UIPanel\\HerdIfIndus"
+    },
+    {
+      "Key": "PageSellIndus",
+      "Value": "UIPanel\\PageSellIndus"
+    },
+    {
+      "Key": "PageEnrichIndus",
+      "Value": "UIPanel\\PageEnrichIndus"
+    },
+    {
+      "Key": "AnimalMountGoodsIndus",
+      "Value": "UIPanel\\AnimalMountGoodsIndus"
+    },
+    {
+      "Key": "GinCatGoodsIndus",
+      "Value": "UIPanel\\GinCatGoodsIndus"
+    },
+    {
+      "Key": "DirectCatGoodsIndus",
+      "Value": "UIPanel\\DirectCatGoodsIndus"
+    },
+    {
+      "Key": "CalciumGarbIndus",
+      "Value": "UIPanel\\CalciumGarbIndus"
+    },
+    {
+      "Key": "StintIndus",
+      "Value": "UIPanel\\StintIndus"
+    },
+    {
+      "Key": "MyTrafficPainIndus",
+      "Value": "UIPanel\\Test\\MyTrafficPainIndus"
+    },
+    {
+      "Key": "PhylumPainIndus",
+      "Value": "UIPanel\\Test\\PhylumPainIndus"
+    },
+    {
+      "Key": "FolkBusIndus",
+      "Value": "UIPanel\\FolkBusIndus"
+    },
+    {
+      "Key": "CashOutPanel",
+      "Value": "UIPanel\\FolkBusIndus"
+    }
+  ]
 }

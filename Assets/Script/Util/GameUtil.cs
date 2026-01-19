@@ -21,7 +21,7 @@ public class GameUtil
     public static BubbleObjData GetBubbleObjData()
     {
         BubbleObjData bubbleObjData = new BubbleObjData();
-        List<BubbleDataItem> bubbleDataList = NetInfoMgr.instance.GameData.bubble_data_list;
+        List<BubbleDataItem> bubbleDataList = LagFlowDon.instance.FactYarn.bubble_data_list;
         double maxWeight = 0;
         foreach (BubbleDataItem item in bubbleDataList)
         {
@@ -70,7 +70,7 @@ public class GameUtil
     public static LottoObjData GetLottoObjData()
     {
         LottoObjData lottoObjData = new LottoObjData();
-        List<LottoDataItem> lottoDataList = NetInfoMgr.instance.GameData.lotto_data_list;
+        List<LottoDataItem> lottoDataList = LagFlowDon.instance.FactYarn.lotto_data_list;
         double maxWeight = 0;
         foreach (LottoDataItem item in lottoDataList)
         {
@@ -109,7 +109,7 @@ public class GameUtil
     public static ScratchObjData GetScratchObjData()
     {
         ScratchObjData scratchObjData = new ScratchObjData();
-        List<ScratchDataItem> scratchDataList = NetInfoMgr.instance.GameData.scratch_data_list;
+        List<ScratchDataItem> scratchDataList = LagFlowDon.instance.FactYarn.scratch_data_list;
         double maxWeight = 0;
         foreach (ScratchDataItem item in scratchDataList)
         {
@@ -144,7 +144,7 @@ public class GameUtil
     {
         SlotObjData slotObjData = new SlotObjData();
 
-        List<SlotDataItem> slotList = new List<SlotDataItem>(NetInfoMgr.instance.GameData.slot_data_list);
+        List<SlotDataItem> slotList = new List<SlotDataItem>(LagFlowDon.instance.FactYarn.slot_data_list);
 
         // foreach (SlotDataItem item in slotList)
         // {
@@ -183,7 +183,7 @@ public class GameUtil
     {
         SlotObjData slotObjData = new SlotObjData();
 
-        List<SlotDataItem> slotList = new List<SlotDataItem>(NetInfoMgr.instance.GameData.slot_data_list);
+        List<SlotDataItem> slotList = new List<SlotDataItem>(LagFlowDon.instance.FactYarn.slot_data_list);
 
         List<SlotDataItem> newList = slotList.Where(item => item.type != SlotObjType.Thanks.ToString()).ToList();
 
@@ -207,8 +207,8 @@ public class GameUtil
             {
                 if (type == RewardType.Cash)
                 {
-                    float A = (float)ParseDouble(NetInfoMgr.instance.InitData.cash_random[0]);
-                    float B = (float)ParseDouble(NetInfoMgr.instance.InitData.cash_random[1]);
+                    float A = (float)ParseDouble(LagFlowDon.instance.SizeYarn.cash_random[0]);
+                    float B = (float)ParseDouble(LagFlowDon.instance.SizeYarn.cash_random[1]);
                     float random = UnityEngine.Random.Range(A, B);
                     return item.multi * (1 + random);
                 }
@@ -271,32 +271,32 @@ public class GameUtil
     // 获取现金权重系数
     public static double GetCashWeightMulti()
     {
-        return GetWeightMulti(SaveDataManager.GetDouble(CConfig.sv_CumulativeCash),
-            NetInfoMgr.instance.InitData.cash_group_real);
+        return GetWeightMulti(CardYarnTraffic.UseBoomer(CFeeble.By_CompetenceFolk),
+            LagFlowDon.instance.SizeYarn.cash_group_real);
     }
 
     public static double GetGoldMulti()
     {
-        return GetMulti(RewardType.Gold, SaveDataManager.GetDouble(CConfig.sv_CumulativeGoldCoin),
-            NetInfoMgr.instance.InitData.gold_group);
+        return GetMulti(RewardType.Gold, CardYarnTraffic.UseBoomer(CFeeble.By_CompetencePreySpit),
+            LagFlowDon.instance.SizeYarn.gold_group);
     }
 
     public static double GetCashMulti()
     {
-        return GetMulti(RewardType.Cash, SaveDataManager.GetDouble(CConfig.sv_CumulativeCash),
-            NetInfoMgr.instance.InitData.cash_group_real);
+        return GetMulti(RewardType.Cash, CardYarnTraffic.UseBoomer(CFeeble.By_CompetenceFolk),
+            LagFlowDon.instance.SizeYarn.cash_group_real);
     }
 
     public static double GetCashMultiWithOutRandom()
     {
-        return GetMultiWithOutRandom(SaveDataManager.GetDouble(CConfig.sv_CumulativeCash),
-            NetInfoMgr.instance.InitData.cash_group_real);
+        return GetMultiWithOutRandom(CardYarnTraffic.UseBoomer(CFeeble.By_CompetenceFolk),
+            LagFlowDon.instance.SizeYarn.cash_group_real);
     }
 
     public static double GetAmazonMulti()
     {
-        return GetMulti(RewardType.Amazon, SaveDataManager.GetDouble(CConfig.sv_CumulativeAmazon),
-            NetInfoMgr.instance.InitData.amazon_group);
+        return GetMulti(RewardType.Amazon, CardYarnTraffic.UseBoomer(CFeeble.By_CompetenceColony),
+            LagFlowDon.instance.SizeYarn.amazon_group);
     }
 
     public static List<T> ListClone<T>(object List)

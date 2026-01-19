@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Script: {fileID: 11500000, guid: f095445bace93bb478b1b9a38f6faa26, type: 3}
   m_Name: wenzi_Atlas
   m_EditorClassIdentifier: 
   atlasFile: {fileID: 4900000, guid: b1d8c95fab16ded43b58250c26892cbe, type: 3}

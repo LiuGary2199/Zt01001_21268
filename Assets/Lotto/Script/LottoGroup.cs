@@ -70,7 +70,7 @@ public class LottoGroup : MonoBehaviour
     /// <summary>
     /// 灯带
     /// </summary>
-    public GameObject LightGroup;
+    public GameObject RoyalReply;
 
     public Sprite small_gold_icon;
     public Sprite big_gold_icon;
@@ -282,7 +282,7 @@ public class LottoGroup : MonoBehaviour
     /// </summary>
     void animationOnRotate()
     {
-        LightGroup.GetComponent<LightGroup>().OnRotate();
+        RoyalReply.GetComponent<RoyalReply>().OnRotate();
     }
 
     /// <summary>
@@ -290,8 +290,8 @@ public class LottoGroup : MonoBehaviour
     /// </summary>
     void animationOnReward()
     {
-        LightGroup.GetComponent<LightGroup>().GetLotto();
-        LightGroup.GetComponent<LightGroup>().LightGroup_3.SetActive(false);
+        RoyalReply.GetComponent<RoyalReply>().UseStint();
+        RoyalReply.GetComponent<RoyalReply>().RoyalReply_3.SetActive(false);
     }
 
 
@@ -300,7 +300,7 @@ public class LottoGroup : MonoBehaviour
     /// </summary>
     void refreshRewardBall()
     {
-        lottoDataList = NetInfoMgr.instance.GameData.lotto_data_list;
+        lottoDataList = LagFlowDon.instance.FactYarn.lotto_data_list;
         for (int i = 0; i < lottoDataList.Count; i++)
         {
             GameObject lottoObj = RewardList[i].gameObject;
@@ -328,7 +328,7 @@ public class LottoGroup : MonoBehaviour
     /// </summary>
     public void GetReward()
     {
-        LottoPanel.Instance.ShowLottoBonus(rewardObj);
+        StintIndus.Instance.LaneStintGoods(rewardObj);
     }
 
     public void StartMusic()
@@ -348,7 +348,7 @@ public class LottoGroup : MonoBehaviour
     {
         while (musicFlag)
         {
-            MusicMgr.GetInstance().PlayEffect(MusicType.UIMusic.sound_lotto_rotate, 0.3f);
+            SuiteDon.UseCustomer().HissRatify(SuiteSill.UIMusic.sound_lotto_rotate, 0.3f);
             yield return new WaitForSeconds(0.1f);
         }
     }

@@ -43,7 +43,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4156556561772981347}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0bb04da7064d71145be2507de02e8eb6, type: 3}
+  m_Script: {fileID: 11500000, guid: 208a9bde4b260134680311e1f5c724b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   BaseUrl: http://bluecurarefrog.top
@@ -68,7 +68,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4156556561772981347}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 206ef8726a4f5e649b6cc4f0e174b868, type: 3}
+  m_Script: {fileID: 11500000, guid: d810863d81e5d8a4d8e248afd1ae86c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   gameCanvas: {fileID: 0}
@@ -82,7 +82,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4156556561772981347}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 55e6df239df9c4b43bb3f9a4eb3d000d, type: 3}
+  m_Script: {fileID: 11500000, guid: 5869c1bf22bb3a74c9774e5d5c83753a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   appid: com.ballgame.plinkomaster
@@ -95,7 +95,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4156556561772981347}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 188b98d692fe6ab49bb467109884fc45, type: 3}
+  m_Script: {fileID: 11500000, guid: e58cc8a4c92e53e44ae6c1a6ae821d7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   adjustID: 5kzdsr35g8ow

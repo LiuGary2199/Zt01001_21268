@@ -161,7 +161,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 39299878}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8d7972c568b50940a54c7f599af66c5, type: 3}
+  m_Script: {fileID: 11500000, guid: b169edd296ded154b897f5e7e3e1d05e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _Language: Spanish
@@ -250,7 +250,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 87e96283e85053343bc47c9691614f7c, type: 3}
+  m_Texture: {fileID: 2800000, guid: aa51f5c76eb8935429b60e2f448150d0, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -274,7 +274,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 481ab606793a67349be805c13febeba0, type: 3}
+  m_Script: {fileID: 11500000, guid: aa1b23592780abc40b98ddfff90a79c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 434853231}
@@ -460,7 +460,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 434853228}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: TextMesh Pro Text
@@ -616,7 +616,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d96a6c3ea7d28744aacc367115a71af5, type: 3}
+  m_Script: {fileID: 11500000, guid: 528e61a74c50c274cbca9c364f40ed74, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 2027472999}
@@ -669,7 +669,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 566742023}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8d7972c568b50940a54c7f599af66c5, type: 3}
+  m_Script: {fileID: 11500000, guid: b169edd296ded154b897f5e7e3e1d05e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _Language: French
@@ -758,7 +758,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: fdd6d36bfa4c41c4f988be3be486b5f8, type: 3}
+  m_Texture: {fileID: 2800000, guid: 32c2b966e6850634d849b5fd222d7ade, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -994,7 +994,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1229809390}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8d7972c568b50940a54c7f599af66c5, type: 3}
+  m_Script: {fileID: 11500000, guid: b169edd296ded154b897f5e7e3e1d05e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _Language: English
@@ -1083,7 +1083,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 8f7115ef5a3ecfd42935c3ff54434ae8, type: 3}
+  m_Texture: {fileID: 2800000, guid: b56615241dc66e440a8a8a5c97f2cbeb, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -1138,7 +1138,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1364070357}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 488051eaa73ba421e8fe4868f2e0f364, type: 3}
+  m_Script: {fileID: 11500000, guid: e58bfdd0466505f40ba429c7f98dec6c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mSource:
@@ -1752,7 +1752,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 2027472997}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: TextMesh Pro Text

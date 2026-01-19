@@ -9,11 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ebc0ba1b5ef6b4a6b9dd53d7eadfea16, type: 3}
+  m_Script: {fileID: 11500000, guid: b95ab42bc680edd439b76bca050ba2a3, type: 3}
   m_Name: AppLovinSettings
   m_EditorClassIdentifier: 
   qualityServiceEnabled: 1
-  sdkKey: R0fv8TQPg4oi4cESnkK49qwuYCoYPptd40RKdBVgpETKO2dX0YF+//1kJ6ObaG3zByMV9HYcJLFfgnJ3jeRPyqnFXsWVxtVh1sn0vlXcbtpbfOxnenvx8A==
+  sdkKey: cEPxW03WUgc5Q3sAZLP0o9D1XUe1Z4pLCMzXw9CJifDbM9iDtgMwFKl36T3QVWadzizlCmWESPA5+06hYLinLiD8n+n+wq3Z9F4sQuMmbTKy/c5I6swo2g==
   setAttributionReportEndpoint: 0
   addApsSkAdNetworkIds: 0
   customGradleVersionUrl: 

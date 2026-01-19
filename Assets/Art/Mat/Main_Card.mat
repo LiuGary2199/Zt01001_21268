@@ -31,7 +31,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 6be294710cd81c74c98d916e7db87af7, type: 3}
+        m_Texture: {fileID: 2800000, guid: c68bc195e36a2bf45a53716442bdf778, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MaskTex:

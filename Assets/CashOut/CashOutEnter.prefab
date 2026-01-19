@@ -66,7 +66,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 70eea4b5ba2c4034ababaa74cf50dbf6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 583a35eddb05bf046a404da0314beedf, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -692,7 +692,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: cf065a8427cd33e429191304ceb370c9, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d272998cdeba2864e9d094b553d1546b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -711,7 +711,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3057806119814513040}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f3f25117a2cf635408047f128d5dfa7b, type: 3}
+  m_Script: {fileID: 11500000, guid: 98c59557900a7044f89f6a74bf36bcee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   OpenPanelBtn1: {fileID: 4513750623384823372}

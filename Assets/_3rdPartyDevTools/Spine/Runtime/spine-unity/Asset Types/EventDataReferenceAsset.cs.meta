@@ -1,12 +1,12 @@
 fileFormatVersion: 2
-guid: 8e60be42c1473144db0fd3337c25b500
+guid: 2ed9c1e08e69f894796aef17569fec9e
 timeCreated: 1523330891
 licenseType: Free
 MonoImporter:
   serializedVersion: 2
   defaultReferences: []
   executionOrder: 0
-  icon: {fileID: 2800000, guid: d226a80acc775714aa78b85e16a00e9b, type: 3}
+  icon: {fileID: 2800000, guid: 0de5e8257bdc71f4f95c3fb0d83f1471, type: 3}
   userData: 
   assetBundleName: 
   assetBundleVariant: 

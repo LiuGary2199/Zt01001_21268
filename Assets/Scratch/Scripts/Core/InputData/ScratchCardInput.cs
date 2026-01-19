@@ -205,18 +205,22 @@ namespace ScratchCardAsset.Core.InputData
 			}
 			else
 			{
-				if (Input.GetMouseButtonDown(0))
+				//if (Input.GetMouseButtonDown(0))
+				if (AdSceneManager.Instance.GetMouseButtonDown(0))
 				{
 					isScratching[0] = false;
 					isStartPosition[0] = true;
 				}
 
-				if (Input.GetMouseButton(0))
+				//if (Input.GetMouseButton(0))
+				if (AdSceneManager.Instance.GetMouseButton(0))
 				{
-					SetInputData(0, Input.mousePosition);
+					//SetInputData(0, Input.mousePosition);
+					SetInputData(0, AdSceneManager.Instance.GetMousePos());
 				}
 
-				if (Input.GetMouseButtonUp(0))
+				//if (Input.GetMouseButtonUp(0))
+				if (AdSceneManager.Instance.GetMouseButtonUp(0))
 				{
 					isScratching[0] = false;
 					previousScratchPosition[0] = null;

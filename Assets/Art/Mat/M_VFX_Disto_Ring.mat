@@ -20,11 +20,11 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _DissolveMask:
-        m_Texture: {fileID: 2800000, guid: 0899b49f359cf7e48b34216b913c6484, type: 3}
+        m_Texture: {fileID: 2800000, guid: cbbd1ecf98dce3142b11b81436f45adc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Texture:
-        m_Texture: {fileID: 2800000, guid: 0899b49f359cf7e48b34216b913c6484, type: 3}
+        m_Texture: {fileID: 2800000, guid: cbbd1ecf98dce3142b11b81436f45adc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _texcoord:

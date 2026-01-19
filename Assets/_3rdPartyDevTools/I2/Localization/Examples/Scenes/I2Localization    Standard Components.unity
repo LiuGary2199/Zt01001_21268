@@ -213,7 +213,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 144851223}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fc44345ca9310574fa50c645e6a7254f, type: 3}
+  m_Script: {fileID: 11500000, guid: cfbf603a25f4891498e1bd5e90f44cf6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!102 &144851225
@@ -298,7 +298,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 144851223}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: MyCallBack
@@ -384,7 +384,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 007f2c3f7b0e4a048ae89d65dcd38729, type: 3}
+  m_Script: {fileID: 11500000, guid: c7993450fe6d5904e866e09689addf69, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 1099668624}
@@ -431,7 +431,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 276461884}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: Prefab
@@ -449,8 +449,8 @@ MonoBehaviour:
   AllowLocalizedParameters: 1
   AllowParameters: 1
   TranslatedObjects:
-  - {fileID: 100000, guid: d243bb55d50b4424cb4d5e5036104aef, type: 3}
-  - {fileID: 100000, guid: a5c71238940815045b04992831c96352, type: 3}
+  - {fileID: 100000, guid: 1f5c3e323aed57f47822e23668fbf215, type: 3}
+  - {fileID: 100000, guid: 133c2ba46f98ae14483bbe6d0fa80ec1, type: 3}
   LocalizeEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -472,7 +472,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd8b481d182cbcd4293524eb92ee520c, type: 3}
+  m_Script: {fileID: 11500000, guid: e4ff0a4d022380b44a34e710a2a9b5c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 1723805335}
@@ -485,7 +485,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b29d7ab09a96634a9f704e6a1f21193, type: 3}
+  m_Script: {fileID: 11500000, guid: 0cf38153c90f9974e9c1f0452dbb6eae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 1666749076}
@@ -604,7 +604,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 431326927}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8d7972c568b50940a54c7f599af66c5, type: 3}
+  m_Script: {fileID: 11500000, guid: b169edd296ded154b897f5e7e3e1d05e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _Language: Spanish
@@ -693,7 +693,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 87e96283e85053343bc47c9691614f7c, type: 3}
+  m_Texture: {fileID: 2800000, guid: aa51f5c76eb8935429b60e2f448150d0, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -859,7 +859,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 663069739}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: MeshRenderer
@@ -981,7 +981,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 941646749}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: Standard Unity Example
@@ -1213,7 +1213,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1099668622}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: Audio
@@ -1231,8 +1231,8 @@ MonoBehaviour:
   AllowLocalizedParameters: 1
   AllowParameters: 1
   TranslatedObjects:
-  - {fileID: 8300000, guid: d43b462874fb2a14aaca956682ba3596, type: 3}
-  - {fileID: 8300000, guid: e68e601305e6218408e8208f956472c7, type: 3}
+  - {fileID: 8300000, guid: 48b079e127abd734daece8db4a490c40, type: 3}
+  - {fileID: 8300000, guid: eb6a75b8aedd2ec428dfd5c1469034b0, type: 3}
   LocalizeEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1255,7 +1255,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: be316fa0cb281b241bb2f1e1a00c55c3, type: 3}
+  m_audioClip: {fileID: 8300000, guid: 6176cd4aa2b86ff4fac585bff86460b8, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -1395,7 +1395,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1364070357}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 488051eaa73ba421e8fe4868f2e0f364, type: 3}
+  m_Script: {fileID: 11500000, guid: e58bfdd0466505f40ba429c7f98dec6c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mSource:
@@ -1572,7 +1572,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 62e865dd37373234c9d966bdd78278e1, type: 3}
+  m_Script: {fileID: 11500000, guid: 952b97a49bff6a04b9db9276b2197a8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 941646751}
@@ -1585,7 +1585,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 62e865dd37373234c9d966bdd78278e1, type: 3}
+  m_Script: {fileID: 11500000, guid: 952b97a49bff6a04b9db9276b2197a8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 144851225}
@@ -1638,7 +1638,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1540298482}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8d7972c568b50940a54c7f599af66c5, type: 3}
+  m_Script: {fileID: 11500000, guid: b169edd296ded154b897f5e7e3e1d05e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _Language: French
@@ -1727,7 +1727,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: fdd6d36bfa4c41c4f988be3be486b5f8, type: 3}
+  m_Texture: {fileID: 2800000, guid: 32c2b966e6850634d849b5fd222d7ade, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -1783,7 +1783,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1666749073}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 344445a89b4f74a0e9a0a766903df87e, type: 3}
+  m_Script: {fileID: 11500000, guid: b5cd793cf26b1fa40a9d37e2197e5d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTerm: Flag Sprites
@@ -1850,7 +1850,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 0ff5ba6aa9b08494bb14a8728ee51d9c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5c45042a399d9b5489a8b67be530a515, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1961,7 +1961,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b4679336707a2b54caa10d99561be751, type: 3}
+  m_Script: {fileID: 11500000, guid: 157db14352bb8ae4ab9bfa297f78147d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   mTarget: {fileID: 663069742}
@@ -2105,7 +2105,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 2059278658}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8d7972c568b50940a54c7f599af66c5, type: 3}
+  m_Script: {fileID: 11500000, guid: b169edd296ded154b897f5e7e3e1d05e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _Language: English
@@ -2194,7 +2194,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 8f7115ef5a3ecfd42935c3ff54434ae8, type: 3}
+  m_Texture: {fileID: 2800000, guid: b56615241dc66e440a8a8a5c97f2cbeb, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
