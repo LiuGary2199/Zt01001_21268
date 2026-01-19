@@ -10,7 +10,7 @@ using UnityEngine;
 
 public class MakerFateTyrannical : MonoBehaviour
 {
-    public int Index = 0;
+    //public int Index = 0;
     private void OnMouseOver()
     {
 
@@ -23,13 +23,13 @@ public class MakerFateTyrannical : MonoBehaviour
 
             //打点 关闭商店后行为
             CashOutManager.UseCustomer().SendEvent1304();
-            Index += 1;
+           // Index += 1;
         }
-        if (Index >= 10)
-        {
-            Index = 0;
-            UITraffic.UseCustomer().LaneUIMovie(nameof(CalciumGarbIndus));
-        }
+        //if (Index >= 10)
+        //{
+        //    Index = 0;
+        //    UITraffic.UseCustomer().LaneUIMovie(nameof(CalciumGarbIndus));
+        //}
     }
 
 
