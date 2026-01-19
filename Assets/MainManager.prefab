@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4156556561772981347
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4156556561772981344}
+  - component: {fileID: 4156556561772981345}
+  - component: {fileID: 4156556561772981350}
+  - component: {fileID: 4156556561772981348}
+  - component: {fileID: 4156556561772981349}
+  m_Layer: 0
+  m_Name: MainManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4156556561772981344
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4156556561772981347}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4156556561772981345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4156556561772981347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bb04da7064d71145be2507de02e8eb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  BaseUrl: http://bluecurarefrog.top
+  BaseLoginUrl: http://bluecurarefrog.top/api/client/user/getId?gameCode=
+  BaseConfigUrl: http://bluecurarefrog.top/api/client/config?gameCode=
+  BaseTimeUrl: http://bluecurarefrog.top/api/client/common/current_timestamp?gameCode=
+  BaseAdjustUrl: http://bluecurarefrog.top/api/client/user/setAdjustId?gameCode=
+  GameCode: 21088
+  Channel: GooglePlay
+  country: 
+  adManager: {fileID: 0}
+  gaid: 
+  aid: 
+  idfa: 
+  ready: 0
+--- !u!114 &4156556561772981350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4156556561772981347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 206ef8726a4f5e649b6cc4f0e174b868, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gameCanvas: {fileID: 0}
+  isTest: 0
+--- !u!114 &4156556561772981348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4156556561772981347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e6df239df9c4b43bb3f9a4eb3d000d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  appid: com.ballgame.plinkomaster
+--- !u!114 &4156556561772981349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4156556561772981347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 188b98d692fe6ab49bb467109884fc45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adjustID: 5kzdsr35g8ow

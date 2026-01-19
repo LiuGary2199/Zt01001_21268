@@ -1,0 +1,81 @@
+
+loading.png
+size: 2048,1189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baiban
+  rotate: false
+  xy: 2, 587
+  size: 815, 387
+  orig: 815, 387
+  offset: 0, 0
+  index: -1
+carnival
+  rotate: false
+  xy: 2, 1035
+  size: 557, 152
+  orig: 557, 152
+  offset: 0, 0
+  index: -1
+light_1
+  rotate: false
+  xy: 819, 413
+  size: 809, 387
+  orig: 809, 387
+  offset: 0, 0
+  index: -1
+light_2
+  rotate: false
+  xy: 2, 2
+  size: 832, 409
+  orig: 832, 409
+  offset: 0, 0
+  index: -1
+light_off
+  rotate: false
+  xy: 1237, 802
+  size: 809, 385
+  orig: 809, 385
+  offset: 0, 0
+  index: -1
+light_on
+  rotate: false
+  xy: 836, 2
+  size: 832, 409
+  orig: 832, 409
+  offset: 0, 0
+  index: -1
+plinko
+  rotate: false
+  xy: 561, 976
+  size: 674, 211
+  orig: 674, 211
+  offset: 0, 0
+  index: -1
+
+loading2.png
+size: 1446,1063
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_1
+  rotate: false
+  xy: 2, 2
+  size: 1442, 1059
+  orig: 1442, 1059
+  offset: 0, 0
+  index: -1
+
+loading3.png
+size: 1255,1273
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_2
+  rotate: false
+  xy: 2, 2
+  size: 1251, 1269
+  orig: 1251, 1269
+  offset: 0, 0
+  index: -1

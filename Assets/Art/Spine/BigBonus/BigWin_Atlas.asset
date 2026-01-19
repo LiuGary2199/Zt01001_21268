@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: BigWin_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 47c7046a5cecf284bb7b10afb7279038, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 7ff6312dc2b65c4428cc2e0ceb283494, type: 2}
+  - {fileID: 2100000, guid: cffb4d07d2aba364e90e1db078dfd22e, type: 2}
+  - {fileID: 2100000, guid: 49f2c005bedc85a498034b6dac197671, type: 2}
+  - {fileID: 2100000, guid: 7836634ef4af71f4aa33a4e1172df578, type: 2}

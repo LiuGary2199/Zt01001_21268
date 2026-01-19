@@ -1,0 +1,96 @@
+
+guagua.png
+size: 2022,1836
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Lucky
+  rotate: false
+  xy: 2, 1716
+  size: 542, 118
+  orig: 542, 118
+  offset: 0, 0
+  index: -1
+diban
+  rotate: false
+  xy: 812, 537
+  size: 813, 487
+  orig: 813, 487
+  offset: 0, 0
+  index: -1
+light_1
+  rotate: false
+  xy: 780, 1237
+  size: 776, 452
+  orig: 776, 452
+  offset: 0, 0
+  index: -1
+light_2
+  rotate: true
+  xy: 1558, 1026
+  size: 808, 462
+  orig: 808, 462
+  offset: 0, 0
+  index: -1
+light_Y2
+  rotate: true
+  xy: 2, 2
+  size: 533, 932
+  orig: 533, 932
+  offset: 0, 0
+  index: -1
+light_Y3
+  rotate: true
+  xy: 936, 2
+  size: 533, 932
+  orig: 533, 932
+  offset: 0, 0
+  index: -1
+light_off
+  rotate: false
+  xy: 2, 1258
+  size: 776, 431
+  orig: 776, 431
+  offset: 0, 0
+  index: -1
+light_on
+  rotate: false
+  xy: 2, 773
+  size: 808, 462
+  orig: 808, 462
+  offset: 0, 0
+  index: -1
+scratch
+  rotate: false
+  xy: 546, 1691
+  size: 858, 143
+  orig: 858, 143
+  offset: 0, 0
+  index: -1
+
+guagua2.png
+size: 1916,1232
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back
+  rotate: true
+  xy: 2, 86
+  size: 1144, 840
+  orig: 1144, 840
+  offset: 0, 0
+  index: -1
+light_Y1
+  rotate: true
+  xy: 844, 617
+  size: 613, 1070
+  orig: 613, 1070
+  offset: 0, 0
+  index: -1
+light_Y4
+  rotate: true
+  xy: 844, 2
+  size: 613, 1070
+  orig: 613, 1070
+  offset: 0, 0
+  index: -1

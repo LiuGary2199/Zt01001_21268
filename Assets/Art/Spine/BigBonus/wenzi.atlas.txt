@@ -1,0 +1,83 @@
+
+wenzi.png
+size: 426,1073
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Big_B
+  rotate: true
+  xy: 2, 464
+  size: 191, 221
+  orig: 191, 221
+  offset: 0, 0
+  index: -1
+Big_G
+  rotate: true
+  xy: 2, 866
+  size: 205, 226
+  orig: 205, 226
+  offset: 0, 0
+  index: -1
+Big_I
+  rotate: true
+  xy: 2, 367
+  size: 95, 221
+  orig: 95, 221
+  offset: 0, 0
+  index: -1
+Huge_E
+  rotate: true
+  xy: 2, 193
+  size: 172, 213
+  orig: 172, 213
+  offset: 0, 0
+  index: -1
+Huge_G
+  rotate: false
+  xy: 226, 640
+  size: 198, 218
+  orig: 198, 218
+  offset: 0, 0
+  index: -1
+Huge_H
+  rotate: false
+  xy: 225, 425
+  size: 188, 213
+  orig: 188, 213
+  offset: 0, 0
+  index: -1
+Huge_U
+  rotate: false
+  xy: 225, 207
+  size: 184, 216
+  orig: 184, 216
+  offset: 0, 0
+  index: -1
+Mega_A
+  rotate: true
+  xy: 217, 2
+  size: 203, 207
+  orig: 203, 207
+  offset: 0, 0
+  index: -1
+Mega_E
+  rotate: true
+  xy: 2, 24
+  size: 167, 207
+  orig: 167, 207
+  offset: 0, 0
+  index: -1
+Mega_G
+  rotate: false
+  xy: 230, 860
+  size: 193, 211
+  orig: 193, 211
+  offset: 0, 0
+  index: -1
+Mega_M
+  rotate: false
+  xy: 2, 657
+  size: 222, 207
+  orig: 222, 207
+  offset: 0, 0
+  index: -1

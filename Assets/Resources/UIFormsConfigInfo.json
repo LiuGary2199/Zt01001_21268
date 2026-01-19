@@ -1,0 +1,87 @@
+﻿{
+	"ConfigInfo": [
+		{
+			"Key": "本配置文件说明"
+		},
+		{
+			"Key": "GamePanel",
+			"Value": "UIPanel\\GamePanel"
+		},
+		{
+			"Key": "BallLevelUpPanel",
+			"Value": "UIPanel\\BallLevelUpPanel"
+		},
+		{
+			"Key": "GameOverPanel",
+			"Value": "UIPanel\\GameOverPanel"
+		},
+		{
+			"Key": "NewMoreRewardPanel",
+			"Value": "UIPanel\\NewMoreRewardPanel"
+		},
+		{
+			"Key": "NewSettingPanel",
+			"Value": "UIPanel\\NewSettingPanel"
+		},
+		{
+			"Key": "ScoreLevelUpPanel",
+			"Value": "UIPanel\\ScoreLevelUpPanel"
+		},
+		{
+			"Key": "SettingPanel",
+			"Value": "UIPanel\\SettingPanel"
+		},
+		{
+			"Key": "Toast",
+			"Value": "UIPanel\\Toast"
+		},
+		{
+			"Key": "LevelCompletePanel",
+			"Value": "UIPanel\\LevelCompletePanel"
+		},
+		{
+			"Key": "RateUsPanel",
+			"Value": "UIPanel\\RateUsPanel"
+		},
+		{
+			"Key": "MoreSlotPanel",
+			"Value": "UIPanel\\MoreSlotPanel"
+		},
+		{
+			"Key": "MoreRewardPanel",
+			"Value": "UIPanel\\MoreRewardPanel"
+		},
+		{
+			"Key": "GoldenPiggyBonusPanel",
+			"Value": "UIPanel\\GoldenPiggyBonusPanel"
+		},
+		{
+			"Key": "BigWinBonusPanel",
+			"Value": "UIPanel\\BigWinBonusPanel"
+		},
+		{
+			"Key": "NormalWinBonusPanel",
+			"Value": "UIPanel\\NormalWinBonusPanel"
+		},
+		{
+			"Key": "ScratchCardPanel",
+			"Value": "UIPanel\\ScratchCardPanel"
+		},
+		{
+			"Key": "LottoPanel",
+			"Value": "UIPanel\\LottoPanel"
+		},
+		{
+			"Key": "AdManagerTestPanel",
+			"Value": "UIPanel\\Test\\AdManagerTestPanel"
+		},
+		{
+			"Key": "AdjustTestPanel",
+			"Value": "UIPanel\\Test\\AdjustTestPanel"
+		},
+		{
+			"Key": "CashOutPanel",
+			"Value": "UIPanel\\CashOutPanel"
+		}
+	]
+}
