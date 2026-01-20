@@ -30,7 +30,7 @@ public class BaseLottoBallController : MonoBehaviour
     {
         lottoObjData = obj;
         transform.localPosition = firstPos;
-        gameObject.layer = 5;
+        gameObject.layer = 9;
         switch (lottoObjData.LottoObjType)
         {
             case LottoObjType.Gold:

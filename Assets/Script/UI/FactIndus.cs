@@ -246,6 +246,13 @@ public class FactIndus : DietUIMovie
         SizeYarn();
     }
 
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.T))
+        {
+            UITraffic.UseCustomer().LaneUIMovie(nameof(StintIndus));
+        }
+    }
 
     public override void Display()
     {
